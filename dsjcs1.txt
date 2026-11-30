@@ -11,14 +11,14 @@ dsjcs.de5.net,https://gh-proxy.org/https://github.com/bang359/dsj/raw/main/dasha
 中国天气,http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv&playlive=1&authid=0$酒店线路#http://124.165.34.10:8082/rtp/226.0.2.103:8736$山西联通
 每日经济,http://swiftplay.hxkjmedia.com/tv/spbW.m3u8
 澎湃景区,https://play-a2.quklive.com/live/1765245429980053.m3u8
-❤️CCTV4K,https://cctv4k.90a.me/
-❤️CCTV8K,https://cctv8k.90a.me/
-❤️CCTV16-4K,https://cctv16.90a.me/ 
+❤️CCTV4K,https://surl.top/xQQgJE
+❤️CCTV8K,https://surl.top/ZtEPC4
+❤️CCTV16-4K,https://surl.top/vZANam 
 ❤️湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-❤️江苏卫视4K,http://fhrp.90a.me#http://59.172.112.202:8000/hls/20/index.m3u8
+❤️江苏卫视4K,https://surl.top/bvENU2 
 ❤️浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-❤️东方卫视4K,http://shrf.90a.me#http://59.172.112.202:8000/hls/21/index.m3u8
-❤️深圳卫视4K,http://teny.90a.me#http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
+❤️东方卫视4K,http://59.172.112.202:8000/hls/21/index.m3u8
+❤️深圳卫视4K,https://surl.top/5D7QHu
 ❤️北京卫视4K,http://hbhyjq.ufyct.com:1088/hls/37/index.m3u8
 ❤️广东卫视4K,http://221.226.51.220:50081/newlive/live/hls/30/live.m3u8
 ❤️四川卫视4K,http://hbhyjq.ufyct.com:1088/hls/44/index.m3u8
@@ -38,9 +38,9 @@ dsjcs.de5.net,https://gh-proxy.org/https://github.com/bang359/dsj/raw/main/dasha
 淘萌宠,http://mingjd.cn:7077/udp/239.3.1.102:8001$北京联通
 谍战剧场,http://120.237.39.10:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&down=1
 重温经典,http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-CHC动作电影,https://d.0j7.cn/pyDzWj
-CHC影迷电影,https://d.0j7.cn/ihlQDE
-CHC家庭影院,https://d.0j7.cn/na6XQ
+CHC动作电影,https://surl.top/k6msyM
+CHC影迷电影,https://surl.top/5pXHcP
+CHC家庭影院,https://surl.top/ssvtQx
 星爷轮播,http://222.186.39.38:8000/028749/index.m3u8
 至臻4K,http://221.181.100.64/gslbserv.itv.cmvideo.cn/1.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=m
 经典鬼片3000部,https://live.ottiptv.cc/yy/29460894
@@ -1181,7 +1181,7 @@ TVB星河,http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive
 
 🇹🇼台湾,#genre#
 温馨提醒:设置超时30秒最佳,https://gh-proxy.org/https://github.com/bang359/dsj/raw/main/dashang.mp4
-中天新闻,https://url.asia/bdjr43
+中天新闻,https://surl.top/Qx8mNA
 中天亚洲  
 中天综合  
 中天娱乐  
@@ -1209,7 +1209,7 @@ MoMo综合,rtmp://f13h.mine.nu/sat/tv761
 DAZN1,rtmp://f13h.mine.nu/sat/tv731
 DAZN2,rtmp://f13h.mine.nu/sat/tv741 
 Taiwan+,https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8
-NTD,https://url.asia/jtafbe
+NTD,https://surl.top/tUkAhJ
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 Wild TV,https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 动物星球 
