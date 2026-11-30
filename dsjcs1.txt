@@ -11,14 +11,14 @@ dsjcs.de5.net,https://gh-proxy.org/https://github.com/bang359/dsj/raw/main/dasha
 中国天气,http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv&playlive=1&authid=0$酒店线路#http://124.165.34.10:8082/rtp/226.0.2.103:8736$山西联通
 每日经济,http://swiftplay.hxkjmedia.com/tv/spbW.m3u8
 澎湃景区,https://play-a2.quklive.com/live/1765245429980053.m3u8
-❤️CCTV4K 测试
+❤️CCTV4K,https://cctv4k.90a.me/
 ❤️CCTV8K 
-❤️CCTV16-4K 
+❤️CCTV16-4K,https://cctv16.90a.me/ 
 ❤️湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-❤️江苏卫视4K,http://59.172.112.202:8000/hls/20/index.m3u8
+❤️江苏卫视4K,http://fhrp.90a.me#http://59.172.112.202:8000/hls/20/index.m3u8
 ❤️浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-❤️东方卫视4K,http://59.172.112.202:8000/hls/21/index.m3u8
-❤️深圳卫视4K,http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
+❤️东方卫视4K,http://shrf.90a.me#http://59.172.112.202:8000/hls/21/index.m3u8
+❤️深圳卫视4K,http://teny.90a.me#http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
 ❤️北京卫视4K,http://hbhyjq.ufyct.com:1088/hls/37/index.m3u8
 ❤️广东卫视4K,http://221.226.51.220:50081/newlive/live/hls/30/live.m3u8
 ❤️四川卫视4K,http://hbhyjq.ufyct.com:1088/hls/44/index.m3u8
@@ -127,8 +127,8 @@ CGTN阿拉伯语,http://114.228.118.193:7788/609154345
 CGTN西班牙语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 CGTN外语纪录,http://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 CCTV风云剧场,http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0
-CCTV第一剧场,http://221.7.49.226:50085/tsfile/live/0018_4.m3u8?key=txiptv&playlive=1&authid=0 
-CCTV怀旧剧场,http://221.7.49.226:50085/tsfile/live/0017_6.m3u8?key=txiptv&playlive=1&authid=0 
+CCTV第一剧场,http://117.66.250.157:5003/relay/ysp-cctvdyjc.m3u8 
+CCTV怀旧剧场,http://117.66.250.157:5003/relay/ysp-cctvhjjc.m3u8 
 CCTV世界地理 
 CCTV风云音乐,http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0 
 CCTV兵器科技 
@@ -165,10 +165,10 @@ CCTV卫生健康
 内蒙古卫视,http://121.57.88.206:898/hls/19/index.m3u8  
 云南卫视,http://221.226.51.220:50081/newlive/live/hls/33/live.m3u8  
 山西卫视,http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
-青海卫视,http://114.228.118.193:7788/947472506
+青海卫视,http://139.214.182.148:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
 甘肃卫视,http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0 
 西藏卫视,http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
-新疆卫视,http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0  
+新疆卫视,http://139.214.182.148:9901/tsfile/live/1099_1.m3u8?key=txiptv&playlive=1&authid=0  
 兵团卫视,http://114.228.118.193:7788/956923145
 大湾区卫视,http://114.228.118.193:7788/608917627
 延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
