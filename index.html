@@ -7,10 +7,11 @@
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="X-XSS-Protection" content="1; mode=block">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; media-src 'self' http: https:; connect-src 'self' https://wttr.in https://api.ipapi.co https://api.allorigins.win; font-src 'self' https://cdn.jsdelivr.net;">
+<meta name="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https:; media-src 'self' http: https: blob:; connect-src 'self' https://wttr.in https://api.ipapi.co https://api.allorigins.win https://gh-proxy.org https://corsproxy.io https://api.codetabs.com https: http: blob:; font-src 'self' https://cdn.jsdelivr.net;">
 <title>手机网页电视</title>
-<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.1/dist/hls.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/flv.js@1.6.2/dist/flv.min.js" defer></script>
+<!-- 播放内核：hls.js 播放 .m3u8；mpegts.js 播放 .ts / .flv（替代已停止维护的 flv.js） -->
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/mpegts.js@1.7.3/dist/mpegts.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/dplayer@1.27.1/dist/DPlayer.min.js" defer></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dplayer@1.27.1/dist/DPlayer.min.css" media="print" onload="this.media='all'">
 <style>
@@ -225,6 +226,111 @@ document.addEventListener('DOMContentLoaded',()=>{
   console.log = originalLog;
   const list = document.getElementById('list');
   let currentErrorElement = null;
+
+  // ===== 播放内核：hls.js(.m3u8) + mpegts.js(.ts/.flv)，5 级代理回退链 =====
+  var mseSupported = !!window.MediaSource; // iOS Safari 无 MSE，仅支持原生 m3u8
+  var core = { hls: null, mpegts: null, originalUrl: null, type: null, proxyIndex: 0 };
+
+  // 按 URL 后缀（去掉查询参数）判定流类型
+  function detectType(url) {
+    var u = String(url || '').toLowerCase().split('?')[0];
+    if (u.indexOf('.m3u8') !== -1) return 'hls';
+    if (u.indexOf('.flv') !== -1) return 'flv';
+    if (u.indexOf('.ts') !== -1) return 'ts';
+    return 'normal';
+  }
+
+  // CORS 代理失败回退链：原始 → gh-proxy → corsproxy → allorigins → codetabs
+  var proxies = [
+    function (u) { return u; },
+    function (u) { return 'https://gh-proxy.org/' + u; },
+    function (u) { return 'https://corsproxy.io/?url=' + encodeURIComponent(u); },
+    function (u) { return 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u); },
+    function (u) { return 'https://api.codetabs.com/v1/proxy/?quest=' + encodeURIComponent(u); }
+  ];
+
+  function destroyCore() {
+    if (core.hls) { try { core.hls.destroy(); } catch (e) {} core.hls = null; }
+    if (core.mpegts) {
+      try { core.mpegts.pause(); core.mpegts.unload(); core.mpegts.detachMediaElement(); core.mpegts.destroy(); } catch (e) {}
+      core.mpegts = null;
+    }
+  }
+
+  function showChannelError() {
+    if (currentErrorElement) currentErrorElement.style.display = 'block';
+  }
+
+  function retryNextProxy() {
+    if (core.proxyIndex < proxies.length - 1) {
+      loadStream(dp.video, core.originalUrl, core.type, core.proxyIndex + 1);
+    } else {
+      showChannelError();
+    }
+  }
+
+  function tryPlay(video) {
+    var p = video.play();
+    if (p && typeof p.then === 'function') p.catch(function () {});
+  }
+
+  function loadStream(video, originalUrl, type, proxyIndex) {
+    destroyCore();
+    core.originalUrl = originalUrl;
+    core.type = type;
+    core.proxyIndex = proxyIndex;
+    var url = proxies[proxyIndex](originalUrl);
+
+    if (type === 'hls') {
+      // Safari 原生支持 HLS，优先走原生
+      if (video.canPlayType('application/vnd.apple.mpegurl')) {
+        video.src = url; tryPlay(video); return;
+      }
+      if (window.Hls && Hls.isSupported()) {
+        core.hls = new Hls({ enableWorker: true, lowLatencyMode: true });
+        core.hls.loadSource(url);
+        core.hls.attachMedia(video);
+        core.hls.on(Hls.Events.MANIFEST_PARSED, function () { tryPlay(video); });
+        core.hls.on(Hls.Events.ERROR, function (e, data) {
+          if (data && data.fatal) retryNextProxy();
+        });
+        return;
+      }
+      video.src = url; tryPlay(video); return;
+    }
+
+    if (type === 'ts' || type === 'flv') {
+      // iOS Safari 不支持 MSE，无法播放 ts/flv
+      if (!mseSupported) { showChannelError(); return; }
+      if (window.mpegts && mpegts.getFeatureList && mpegts.getFeatureList().mseLivePlayback) {
+        core.mpegts = mpegts.createPlayer({
+          type: 'mse', url: url, isLive: true, hasAudio: true, hasVideo: true
+        }, {
+          enableWorker: false, enableStashBuffer: false, stashInitialSize: 128, liveBufferLatencyChasing: true
+        });
+        core.mpegts.attachMediaElement(video);
+        core.mpegts.load();
+        tryPlay(video);
+        core.mpegts.on(mpegts.Events.ERROR, function () { retryNextProxy(); });
+        return;
+      }
+      video.src = url; tryPlay(video); return;
+    }
+
+    // 其它格式（mp4 等）走原生
+    video.src = url; tryPlay(video);
+  }
+
+  // 浏览器会拦截"有声自动播放"：首次在页面任意位置点/触一下即解锁播放
+  function unlockOnGesture() {
+    var v = dp && dp.video;
+    if (v && v.paused) { v.play().catch(function () {}); }
+    document.removeEventListener('click', unlockOnGesture);
+    document.removeEventListener('touchstart', unlockOnGesture);
+  }
+  document.addEventListener('click', unlockOnGesture);
+  document.addEventListener('touchstart', unlockOnGesture);
+
   const lunarInfo = [
     0x04bd8,0x04ae0,0x0a570,0x054d5,0x0d260,0x0d950,0x16554,0x056a0,0x09ad0,0x055d2,
     0x04ae0,0x0a5b6,0x0a4d0,0x0d250,0x1d255,0x0b540,0x0d6a0,0x0ada2,0x095b0,0x14977,
@@ -596,13 +702,10 @@ document.addEventListener('DOMContentLoaded',()=>{
     if (!url || preloadCache.has(url)) return;
     preloadCache.set(url, 'loading');
     
-    let type = 'normal';
-    if (url.includes('.m3u8') || url.includes('.ts')) type = 'hls';
-    if (url.includes('.flv')) type = 'flv';
-    
+    const type = detectType(url);
     const isMobile = /Mobile|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
     let preloadUrl = url;
-    if (!isMobile && location.protocol === 'https:' && !url.startsWith('http://') && (type === 'hls' || type === 'flv')) {
+    if (!isMobile && location.protocol === 'https:' && !url.startsWith('http://') && (type === 'hls' || type === 'flv' || type === 'ts')) {
       preloadUrl = 'https://api.allorigins.win/raw?url=' + encodeURIComponent(url);
     }
     
@@ -645,15 +748,8 @@ document.addEventListener('DOMContentLoaded',()=>{
       }
       
       if (dp.video) dp.pause();
-      let type = 'normal';
-      if (url.includes('.m3u8') || url.includes('.ts')) type = 'hls';
-      if (url.includes('.flv')) type = 'flv';
-      
-      const isMobile = /Mobile|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-      if (!isMobile && location.protocol === 'https:' && !url.startsWith('http://') && (type === 'hls' || type === 'flv')) {
-        url = 'https://api.allorigins.win/raw?url=' + encodeURIComponent(url);
-      }
-      
+      const type = detectType(url);
+
       let isError = false;
       const errorHandler = () => {
         if (!isError) {
@@ -678,11 +774,10 @@ document.addEventListener('DOMContentLoaded',()=>{
         dp.videoWrap.style.visibility = 'visible';
       }
       
-      dp.switchVideo({ url, type });
-      dp.video.volume = 0.5;
-      dp.play().catch((error) => {
-        if (error && (error.name === 'NetworkError' || error.message.includes('decode'))) errorHandler();
-      });
+      if (dp.video) {
+        dp.video.volume = 0.5;
+        loadStream(dp.video, url, type, 0);
+      }
       
       if (dp.video) {
         dp.video.oncanplay = () => {
