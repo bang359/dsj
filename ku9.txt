@@ -79,7 +79,7 @@ CGTN Documentary,http://A/ku9/js/web.js?id=https://www.yangshipin.cn/tv/home?pid
 甘肃卫视,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190408
 
 
-央视网,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+央视网,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 CCTV1,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv1/
 CCTV2,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv2/
 CCTV3,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv3/
@@ -100,7 +100,7 @@ CCTV16,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv16/
 CCTV17,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv17/
 CCTV4欧洲,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctveurope/index.shtml
 CCTV4美洲,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctvamerica/
-河南党建,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+河南党建,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 CCTV1,http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=1
 CCTV3,http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=2
 CCTV5,http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=3
@@ -118,7 +118,7 @@ CCTV13,http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=10
 河南民生,http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=15
 河南梨园,http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=16
 
-荔枝网,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+荔枝网,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 广东卫视,http://A/ku9/js/web.js?id=https://www.gdtv.cn/tvChannelDetail/43
 广东珠江,http://A/ku9/js/web.js?id=https://www.gdtv.cn/tvChannelDetail/44
 广东新闻,http://A/ku9/js/web.js?id=https://www.gdtv.cn/tvChannelDetail/45
@@ -152,12 +152,12 @@ CCTV央视文化精品频道,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/
 CCTV央视台球频道,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600099652
 CCTV电视指南频道,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600099656
 CCTV卫生健康频道,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600099651
-央视新闻网,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+央视新闻网,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 CCTV1,http://A/ku9/js/web.js?id=https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=11200132825562653886%26toc_style_id=feeds_only_back%26share_to=copy_url%26track_id=c3e89ea6-77d8-4230-89a3-a492aa16ee4c
 CCTV2,http://A/ku9/js/web.js?id=https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=12030532124776958103%26toc_style_id=feeds_only_back%26share_to=copy_url%26track_id=8ff44314-c7a7-4241-be6e-11a7b7224db4
 CCTV4,http://A/ku9/js/web.js?id=https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=10620168294224708952%26toc_style_id=feeds_only_back%26share_to=copy_url%26track_id=7f4e2027-e822-49f3-88b1-2ffe00919f92
 CCTV13,http://A/ku9/js/web.js?id=https://m-live.cctvnews.cctv.com/live/landscape.html?liveRoomNumber=16265686808730585228%26toc_style_id=feeds_only_back%26share_to=copy_url%26track_id=ac0e1dc7-d2a2-403b-ad45-9ed44fe89895
-教育,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+教育,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 CETV1,http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_ffa6b6e1b32b4a16a73eb3ef66f8bfc7.html
 CETV2,http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_80d0ffb42c114eaf9663708629ff0a3e.html
 CETV4,http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca90800fb4225.html
@@ -166,7 +166,7 @@ CECTV-2 国际旅游,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel
 CECTV-3 国际教育,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
 CECTV-4 国际健康,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
 
-北京,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+北京,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 北京卫视,http://A/ku9/js/web.js?id=https://www.btime.com/btv/btvsy_index
 上海,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
 东方卫视4k,http://A/ku9/js/web.js?id=https://live.kankanews.com/huikan?id=1
@@ -177,7 +177,7 @@ CECTV-4 国际健康,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel
 五星体育,http://A/ku9/js/web.js?id=https://live.kankanews.com/huikan?id=10
 魔都眼,http://A/ku9/js/web.js?id=https://live.kankanews.com/huikan?id=11
 新纪实,http://A/ku9/js/web.js?id=https://live.kankanews.com/huikan?id=12
-湖南,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+湖南,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 长沙新闻,http://A/ku9/js/web.js?id=https://live.mgtv.com/?channelId=269
 长沙新闻,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=346%26uin=1648
 长沙政法,http://A/ku9/js/web.js?id=https://live.mgtv.com/?channelId=254
@@ -190,7 +190,7 @@ CECTV-4 国际健康,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel
 娄底1,http://A/ku9/js/web.js?id=http://www.ldntv.cn/folder51/folder154/folder171
 郴州1,http://A/ku9/js/web.js?id=https://www.ngcz.tv/folder83/folder86
 郴州2,http://A/ku9/js/web.js?id=http://share.ngcz.tv/?_hgOutLink=live/livedetail%26channel_id=30
-河北,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+河北,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 河北卫视,http://A/ku9/js/web.js?id=https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=0
 河北经济生活,http://A/ku9/js/web.js?id=https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=1
 河北农民,http://A/ku9/js/web.js?id=https://www.hebtv.com/19/19js/st/xdszb/index.shtml?index=2
@@ -211,7 +211,7 @@ CECTV-4 国际健康,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel
 沧州综合,http://A/ku9/js/web.js?id=https://www.czgd.tv/Article/des?infoid=32768%26modelid=3
 沧州公共,http://A/ku9/js/web.js?id=https://www.czgd.tv/Article/des?infoid=32769%26modelid=3
 沧州影视娱乐,http://A/ku9/js/web.js?id=https://www.czgd.tv/Article/des?infoid=32770%26modelid=3
-江西,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+江西,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 江西卫视,http://A/ku9/js/web.js?id=https://www.jxntv.cn/live/%23/
 cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live?channel=1
 cctv-南昌文旅,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live?channel=2
@@ -225,7 +225,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 九江教育,http://A/ku9/js/web.js?id=https://www.jjntv.cn/live?id=jjfz
 宜春综合,http://A/ku9/js/webyichun.js?id=https://h5-yc.newsyc.com/front-cloudlive-manage-h5/index.html?id=610897459610271744
 宜春公共频道,http://A/ku9/js/webyichun.js?id=http://h5-yc.newsyc.com/front-cloudlive-manage-h5/index.html?id=636127231831396352
-辽宁,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+辽宁,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 大连新闻综合,rtmp://secret.dltv.cn/dreamStreamCore/tcb3IB5/lv500
 大连生活,rtmp://secret.dltv.cn/dreamStreamCore/JzcFkF4/lv500
 大连文体,rtmp://secret.dltv.cn/dreamStreamCore/hxT7Fc3/lv500
@@ -240,7 +240,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 辽宁沈阳浑河桥,http://A/ku9/js/web.js?id=https://livechina.cctv.com/live_zb/LIVE3331.html?pageid=3331%26tag=MicroLiveType
 辽宁大连金普区大黑山,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/live/78563?uin=1332
 
-重庆,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+重庆,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 重庆新闻,http://A/ku9/js/web.js?id=https://www.cbg.cn/web/list/4918/1.html?5DEFC70C1A4AOD5173881C62BD4ACAD0
 河南,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
 河南都市,http://A/ku9/js/web.js?id=https://www.hntv2.net/index.html%23/pages/tv/index
@@ -279,7 +279,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 信阳文旅,http://A/ku9/js/web.js?id=https://wap.xytv.cn/share/page/tvLive?tvid=3%26webProId=1%26tvType=1%26webTenId=1%26invCode=%26userName=%26origin=1%26webSoleId=39afabf7e90b4e708f7583ec223ea541
 信阳浉河,http://A/ku9/js/web.js?id=https://wap.xytv.cn/share/page/tvLive?tvid=5%26webProId=1%26tvType=1%26webTenId=1%26invCode=%26userName=%26origin=1%26webSoleId=e61a40bfa9414965984a6dcea76b3c60
 信阳平桥,http://A/ku9/js/web.js?id=https://wap.xytv.cn/share/page/tvLive?tvid=4%26webProId=1%26tvType=1%26webTenId=1%26invCode=%26userName=%26origin=1%26webSoleId=26c2c106d4b34cbcade8fb115eb5e51e
-吉林,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+吉林,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 吉林卫视,http://A/ku9/js/web.js?id=https://www.jlntv.cn/tv
 长春综合频道,http://A/ku9/js/web.js?id=https://chinactv.com/live/1442880654565093377.html
 长春文旅体育,http://A/ku9/js/web.js?id=https://chinactv.com/live/1442880767035355137.html
@@ -288,7 +288,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 长春汽车频道,http://A/ku9/js/web.js?id=https://chinactv.com/live/1442881026868293634.html
 吉林市综合,http://A/ku9/js/web.js?id=https://www.jlcgbdstxmt.com/application/tvradio/h5/detail.html?type=tv%26id=11
 四平综合,http://A/ku9/js/web.js?id=http://evfh-www.plus.jlntv.cn/siping/folder134/folder158
-湖北,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+湖北,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 湖北卫视,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/431
 湖北经视,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/432
 湖北综合,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/433
@@ -319,7 +319,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 荆州新闻综合,http://A/ku9/js/web.js?id=http://m-jingzhou.cjyun.org/dszb
 咸宁新闻综合,http://A/ku9/js/web.js?id=https://app.cjyun.org.cn/video/videojs/index?site_id=10140%26id=91%26page=canvas%26live_type=1
 咸宁经济生活,http://A/ku9/js/web.js?id=https://app.cjyun.org.cn/video/videojs/index?site_id=10140%26id=80%26page=canvas%26live_type=1
-江苏,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+江苏,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 江苏卫视4K,http://A/ku9/js/web.js?id=https://live.jstv.com?channelId=676
 江苏卫视,http://A/ku9/js/web.js?id=https://live.jstv.com?channelId=670
 江苏城市,http://A/ku9/js/web.js?id=https://live.jstv.com/?channelId=669
@@ -356,7 +356,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 盐城新闻综合,https://live1yc.0515yc.cn/ycyt01/sd/live.m3u8
 盐城城市公共,https://live1yc.0515yc.cn/ycet02/sd/live.m3u8
 盐城法制生活,https://live1yc.0515yc.cn/ycst03/sd/live.m3u8
-广东,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+广东,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 深圳卫视,http://A/ku9/js/web.js?id=https://www.sztv.com.cn/pindao/index.html?id=7867
 深圳都市,http://A/ku9/js/web.js?id=https://www.sztv.com.cn/pindao/index.html?id=7868
 深圳电视剧,http://A/ku9/js/web.js?id=https://www.sztv.com.cn/pindao/index.html?id=7880
@@ -393,7 +393,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 开平综合,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=1434%26uin=1132
 开平生活,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=1435%26uin=1132
 
-山东,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+山东,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 青岛-1,http://A/ku9/js/web.js?id=http://www.qtv.com.cn/live/tv/index.shtml
 青岛-2,http://A/ku9/js/web.js?id=http://www.qtv.com.cn/live/tv/tv_qtv2.shtml
 青岛-3,http://A/ku9/js/web.js?id=http://www.qtv.com.cn/live/tv/tv_qtv3.shtml
@@ -427,7 +427,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 聊城电视,http://A/ku9/js/web.js?id=http://www.lcxw.cn/kands/
 泰安1,http://A/ku9/js/web.js?id=http://www.taianxinwen.com/tatv/contents/113/1.html
 泰安2,http://A/ku9/js/web.js?id=http://live.1545ts.net/zhibotatv2.html
-甘肃,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+甘肃,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
 文化影视,https://live.gstv.com.cn/live/lg2va3a.m3u8
 移动电视,https://live.gstv.com.cn/live/j6od116.m3u8
@@ -485,7 +485,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 安吉新闻综合,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=1499%26uin=1253
 
 
-安徽,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+安徽,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 安徽卫视,http://A/ku9/js/web.js?id=https://www.ahtv.cn/folder9000/folder20193?channelIndex=0
 安徽经济生活,http://A/ku9/js/web.js?id=https://www.ahtv.cn/folder9000/folder20193?channelIndex=1
 安徽综艺体育,http://A/ku9/js/web.js?id=https://www.ahtv.cn/folder9000/folder20193?channelIndex=2
@@ -509,7 +509,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 铜陵教育科技,http://A/ku9/js/web.js?id=http://wxfx.tlbts.com/mag/livevideo/v1/video/wapVideoView?id=58
 黄山新闻综合,http://A/ku9/js/web.js?id=http://www.hsnewsnet.com/web/tvnews/
 黄山文旅,http://A/ku9/js/web.js?id=http://www.hsnewsnet.com/web/tvlife/
-贵州,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+贵州,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 贵州卫视,http://A/ku9/js/web.js?id=https://www.gzstv.com/tv/ch01
 贵州公共,http://A/ku9/js/web.js?id=https://www.gzstv.com/tv/ch02
 贵州影视文艺,http://A/ku9/js/web.js?id=https://www.gzstv.com/tv/ch03
@@ -531,7 +531,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 黔东南,http://A/ku9/js/web.js?id=https://movement.gzstv.com/streams/videolive/82
 黔西南综合,http://A/ku9/js/web.js?id=https://movement.gzstv.com/streams/videolive/83
 黔东南,http://A/ku9/js/web.js?id=https://movement.gzstv.com/streams/videolive/81
-黑龙江,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+黑龙江,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 黑龙江卫视,http://A/ku9/js/web.js?id=https://www.hljtv.com/live/folder418/
 黑龙江文体,http://A/ku9/js/web.js?id=https://www.hljtv.com/live/folder423/
 黑龙江影视,http://A/ku9/js/web.js?id=https://www.hljtv.com/live/folder425/
@@ -544,7 +544,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 哈尔滨影视,http://A/ku9/js/web.js?id=https://www.hrbtv.net/folder79/folder87/
 大庆新闻综合,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/2281?uin=1463
 
-广西,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+广西,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 广西卫视,http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html
 广西综艺旅游,http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_f3335975f9fe11e88bcfe41f13b60c62.html
 广西都市,http://A/ku9/js/web.js?id=https://tv.gxtv.cn/channel/channelivePlay_fdbaf085f9fe11e88bcfe41f13b60c62.html
@@ -575,7 +575,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 柳州,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=1902%26uin=3370
 
 
-山西,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+山西,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 山西卫视,http://A/ku9/js/web.js?id=https://www.sxrtv.com/tv/index.shtml
 
 太原1,http://A/ku9/js/web.js?id=https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811850.html
@@ -610,7 +610,7 @@ l
 晋城电视台,http://A/ku9/js/web.js?id=https://apphhplushttp://A/ku9/js/web.js?id=https.sxrtv.com//a/b/a/live_wap_811846.html
 临汾,http://A/ku9/js/web.js?id=https://apphhplushttp://A/ku9/js/web.js?id=https.sxrtv.com//a/b/a/live_wap_811841.html
 运城1,http://A/ku9/js/web.js?id=https://apphhplushttp://A/ku9/js/web.js?id=https.sxrtv.com//a/b/a/live_wap_811843.html
-陕西,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+陕西,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 陕西卫视,http://A/ku9/js/web.js?id=http://live.snrtv.com/star
 陕西新闻资讯,http://A/ku9/js/web.js?id=http://live.snrtv.com/1
 陕西都市青春,http://A/ku9/js/web.js?id=http://live.snrtv.com/2
@@ -628,7 +628,7 @@ l
 榆林公共,http://A/ku9/js/web.js?id=https://v.ylrb.com/2/2tsp/zb/dszb/336842.shtml
 铜川综合,http://A/ku9/js/web.js?id=https://www.tcsrm.cn/tvradio/tczhpd.html
 铜川公共,http://A/ku9/js/web.js?id=https://www.tcsrm.cn/tvradio/tcggpd.html
-海南,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+海南,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 海南卫视,http://A/ku9/js/web.js?id=http://tc.hnntv.cn/
 三沙卫视,http://A/ku9/js/web.js?id=https://www.hnntv.cn/live.html?playType=livePlay%26channelId=5%26referPage=home
 海南新闻,http://A/ku9/js/web.js?id=https://www.hnntv.cn/live.html?playType=livePlay%26channelId=3%26referPage=home
@@ -636,7 +636,7 @@ l
 海南文旅,http://A/ku9/js/web.js?id=https://www.hnntv.cn/live.html?playType=livePlay%26channelId=6%26referPage=home
 海南少儿,http://A/ku9/js/web.js?id=https://www.hnntv.cn/live.html?playType=livePlay%26channelId=7%26referPage=home
 海南自贸,http://A/ku9/js/web.js?id=https://www.hnntv.cn/live.html?playType=livePlay%26channelId=1%26referPage=home
-福建,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+福建,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 福建新闻,http://A/ku9/js/web.js?id=https://live.fjtv.net/xwpd/
 福建旅游,http://A/ku9/js/web.js?id=https://live.fjtv.net/dspd/
 福建公共,http://A/ku9/js/web.js?id=https://live.fjtv.net/ggpd/
@@ -652,7 +652,7 @@ l
 晋江电视台,http://A/ku9/js/web.js?id=http://www.jinjiang.tv/live/
 宁德新闻综合,http://A/ku9/js/web.js?id=http://share.nddst.com/?_hgOutLink=live/livedetail%26channel_id=41
 宁德新闻综合,http://A/ku9/js/web.js?id=http://share.nddst.com/?_hgOutLink=live/livedetail%26channel_id=42
-宁夏,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+宁夏,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 宁夏卫视,http://A/ku9/js/web.js?id=https://www.nxtv.com.cn/tv/ws/
 宁夏公共,http://A/ku9/js/web.js?id=https://www.nxtv.com.cn/tv/gg/
 宁夏经济,http://A/ku9/js/web.js?id=https://www.nxtv.com.cn/tv/jj/
@@ -662,7 +662,7 @@ l
 银川公共,http://A/ku9/js/web.js?id=https://www.qukanvideo.com/cloud/h5/1731639141671136
 银川生活,http://A/ku9/js/web.js?id=https://www.qukanvideo.com/cloud/h5/1731638744888001
 银川文体,http://A/ku9/js/web.js?id=https://www.qukanvideo.com/cloud/h5/1728443786945132
-青海,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+青海,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 青海卫视,http://A/ku9/js/web.js?id=https://www.qhbtv.com/new_index/live/folder2646/
 青海经视,http://A/ku9/js/web.js?id=https://www.qhbtv.com/new_index/live/folder2647/
 青海都市,http://A/ku9/js/web.js?id=https://www.qhbtv.com/new_index/live/folder2648/
@@ -670,7 +670,7 @@ l
 西宁生活服务,http://A/ku9/js/web.js?id=https://www.xntv.tv/xnshpd
 西宁新闻综合,http://A/ku9/js/web.js?id=https://www.xntv.tv/xwgb
 西宁新闻综合,http://A/ku9/js/web.js?id=https://www.xntv.tv/jtgb
-云南,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+云南,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 云南卫视,http://A/ku9/js/web.js?id=https://www.yntv.cn/live.html
 昆明教育电视台,http://A/ku9/js/web.js?id=https://www.kmetv.com/fccommon/Home/detail?site_id=75%26detail_type=7%26cid=1
 丽江广播电视,http://A/ku9/js/web.js?id=https://www.lijiang.cn/live/
@@ -679,7 +679,7 @@ l
 临沧公共,http://A/ku9/js/web.js?id=https://mtydazzle.yntv.net/live/?companyId=lincang%26_id=5f51f80ee4b04f16d0288801
 西双版纳综合,http://A/ku9/js/web.js?id=http://m.xsbnrtv.cn/cms-tv?column=100116
 怒江综合,http://A/ku9/js/web.js?id=https://www.nujiang.cn/html/video/tv/
-四川,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+四川,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 四川科教频道,http://A/ku9/js/web.js?id=http://www.sctv-8.com.cn/_iframe/iframe_mp4.aspx?iid=637730502807234776
 四川乡村频道,http://A/ku9/js/web.js?id=https://scxc.sctv.com/html/c0111/2024/04/09/1777534112104497154_share.html
 成都新闻综合,http://A/ku9/js/web.js?id=https://www.cditv.cn/show/4845-563.html
@@ -728,7 +728,7 @@ l
 资阳,http://A/ku9/js/web.js?id=https://www.zyrb.com.cn/%23/bD074b747F
 甘孜,http://A/ku9/js/web.js?id=https://www.ganzitv.com/cms/tv/1027139
 阿坝州1,http://A/ku9/js/web.js?id=http://www.aba-news.com.cn/%23/dashboard
-西藏,#genre#,JS=https://gongdian.top/tv/ku9/webview.js
+西藏,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 西藏卫视,http://php.jdshipin.com:8880/xztv.php?id=ws
 西藏藏语,http://php.jdshipin.com:8880/xztv.php?id=zy
 西藏文化影视,http://php.jdshipin.com:8880/xztv.php?id=ys
