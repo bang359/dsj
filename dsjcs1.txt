@@ -79,9 +79,12 @@ CCTV13-新闻,rtsp://111.48.34.138:1554/170000004112/991800010000000500000000000
 校园音乐,https://vd2.bdstatic.com/mda-rhg66pjgq86q0143/360p/h264/1755405757807137576/mda-rhg66pjgq86q0143.mp4?auth_key=1764426688-0-0-80960852adf7ddef833dd9124eae3841&bcevod_channel=searchbox_feed&cr=0&cd=0&pd=1&pt=4&logid=1888834174&vid=7005594265619699806
 
 🖥抖音直播,#genre#
-CCTV2-财经,https://iptv.catvod.com/douyin/nuanxinnengl
-CCTV6-电影,http://cfss.cc/cdn/dy/cctv6media..flv
-CCTV13-新闻,http://cfss.cc/cdn/dy/cctv_video.flv
+CCTV1,https://iptv.catvod.com/douyin/CCTV1
+CCTV2,https://iptv.catvod.com/douyin/nuanxinnengl
+CCTV6,http://cfss.cc/cdn/dy/cctv6media..flv
+CCTV9,http://cfss.cc/cdn/dy/48025733893
+CCTV13,http://cfss.cc/cdn/dy/cctv_video.flv
+九派新闻,https://iptv.catvod.com/douyin/jiupainews
 极目新闻,https://iptv.catvod.com/douyin/915896692100
 维度新闻,https://iptv.catvod.com/douyin/975107749
 东西湖发布,https://iptv.catvod.com/douyin/wuhanlkgrmt
@@ -90,7 +93,6 @@ CCTV13-新闻,http://cfss.cc/cdn/dy/cctv_video.flv
 中国黄金,https://iptv.catvod.com/douyin/80375313070
 宝泉,https://iptv.catvod.com/douyin/baoquan666
 第一财经,https://iptv.catvod.com/douyin/diyicaijing
-九派新闻,https://iptv.catvod.com/douyin/jiupainews
 ta视湖北,https://iptv.catvod.com/douyin/SmarTower
 河南民生,https://iptv.catvod.com/douyin/594830048
 环球网,https://iptv.catvod.com/douyin/huanqiuwang
