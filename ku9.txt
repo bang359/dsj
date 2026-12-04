@@ -1,5 +1,4 @@
 央视频,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
-频道测试,http://rihou.cc:555/tv/频道测试
 playboy,http://A/ku9/js/web.js?id=https://adult-tv-channels.com/playboy-tv-online/
 babes,http://A/ku9/js/web.js?id=http://oxax.tv/babes-tv.html
 CCTV13抖音,http://A/ku9/js/web.js?id=https://live.douyin.com/cctv_video
@@ -78,6 +77,16 @@ CGTN Documentary,http://A/ku9/js/web.js?id=https://www.yangshipin.cn/tv/home?pid
 西藏卫视,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190403
 甘肃卫视,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600190408
 
+4K频道,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
+CCTV16(4K),http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600099502
+CCTV4K,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600002264
+CCTV8K,http://A/ku9/js/web.js?id=https://yangshipin.cn/tv/home?pid=600156816
+湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+江苏卫视4K,http://A/ku9/js/web.js?id=https://live.jstv.com?channelId=676
+浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+东方卫视4k,http://A/ku9/js/web.js?id=https://live.kankanews.com/huikan?id=1
+深圳卫视4K,http://A/ku9/js/web.js?id=https://www.sztv.com.cn/pindao/index.html?liveId=R77mK1v
+广东卫视4K,http://A/ku9/js/web.js?id=https://m.gdtv.cn/tvChannelDetail/110
 
 央视网,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 CCTV1,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv1/
@@ -100,6 +109,7 @@ CCTV16,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv16/
 CCTV17,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctv17/
 CCTV4欧洲,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctveurope/index.shtml
 CCTV4美洲,http://A/ku9/js/web.js?id=https://tv.cctv.com/live/cctvamerica/
+
 河南党建,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 CCTV1,http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=1
 CCTV3,http://A/ku9/js/web.js?id=https://www.hndyjyfw.gov.cn/livePlay.html?u=2
@@ -165,6 +175,37 @@ CECTV-1 汉语文化,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel
 CECTV-2 国际旅游,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
 CECTV-3 国际教育,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
 CECTV-4 国际健康,http://A/ku9/js/web.js?id=http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
+湖北,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
+湖北卫视,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/431
+湖北经视,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/432
+湖北综合,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/433
+湖北公共,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/434
+湖北影视,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/435
+湖北生活,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/436
+湖北教育,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/437
+湖北垄上,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/438
+湖北黄石新闻综合,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/3031?uin=3065
+湖北黄石都市频道,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/3032?uin=3065
+湖北云上黄石,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/3071?uin=3065
+襄阳经济生活,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=2675%26uin=1500
+襄阳综合,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=3061%26uin=1500
+襄阳公共,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=22337%26uin=1500
+襄阳经济生活,http://A/ku9/js/web.js?id=https://xiangyang.cjyun.org/app/streamradio/138
+襄阳综合,http://A/ku9/js/web.js?id=https://xiangyang.cjyun.org/app/streamradio/142
+襄阳公共,http://A/ku9/js/web.js?id=https://xiangyang.cjyun.org/app/streamradio/130
+十堰新闻,http://A/ku9/js/web.js?id=https://www.syiptv.com/tv?station_id=1
+十堰经济旅游,http://A/ku9/js/web.js?id=https://www.syiptv.com/tv?station_id=3
+十堰新闻,http://A/ku9/js/web.js?id=http://52zb.online/xzb/sytv.php?id=1
+十堰经济旅游,http://A/ku9/js/web.js?id=http://52zb.online/xzb/sytv.php?id=3
+荆门新闻综合,http://A/ku9/js/web.js?id=https://www.jmtv.com.cn/folder48/folder50/folder62
+孝感综合,http://A/ku9/js/web.js?id=https://share.xgrb.cn/live_detail?newsid=25009136_xgrb
+孝感生活,http://A/ku9/js/web.js?id=https://share.xgrb.cn/live_detail?newsid=25009684_xgrb
+黄冈广播电视,http://A/ku9/js/web.js?id=http://m-huanggang.cjyun.org/zhibo?2022
+鄂州1,http://A/ku9/js/web.js?id=https://app.iezhou.cn/application/tvradio/h5/detail.html?type=tv%26id=37
+鄂州2,http://A/ku9/js/web.js?id=https://app.iezhou.cn/application/tvradio/h5/detail.html?type=tv%26id=36
+荆州新闻综合,http://A/ku9/js/web.js?id=http://m-jingzhou.cjyun.org/dszb
+咸宁新闻综合,http://A/ku9/js/web.js?id=https://app.cjyun.org.cn/video/videojs/index?site_id=10140%26id=91%26page=canvas%26live_type=1
+咸宁经济生活,http://A/ku9/js/web.js?id=https://app.cjyun.org.cn/video/videojs/index?site_id=10140%26id=80%26page=canvas%26live_type=1
 
 北京,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 北京卫视,http://A/ku9/js/web.js?id=https://www.btime.com/btv/btvsy_index
@@ -288,37 +329,7 @@ cctv-南昌新闻综合,http://A/ku9/js/web.js?id=https://www.nctv.net.cn/live
 长春汽车频道,http://A/ku9/js/web.js?id=https://chinactv.com/live/1442881026868293634.html
 吉林市综合,http://A/ku9/js/web.js?id=https://www.jlcgbdstxmt.com/application/tvradio/h5/detail.html?type=tv%26id=11
 四平综合,http://A/ku9/js/web.js?id=http://evfh-www.plus.jlntv.cn/siping/folder134/folder158
-湖北,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
-湖北卫视,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/431
-湖北经视,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/432
-湖北综合,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/433
-湖北公共,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/434
-湖北影视,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/435
-湖北生活,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/436
-湖北教育,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/437
-湖北垄上,http://A/ku9/js/web.js?id=https://news.hbtv.com.cn/app/tv/438
-湖北黄石新闻综合,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/3031?uin=3065
-湖北黄石都市频道,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/3032?uin=3065
-湖北云上黄石,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/3071?uin=3065
-襄阳经济生活,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=2675%26uin=1500
-襄阳综合,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=3061%26uin=1500
-襄阳公共,http://A/ku9/js/web.js?id=https://web.guangdianyun.tv/tv/?id=22337%26uin=1500
-襄阳经济生活,http://A/ku9/js/web.js?id=https://xiangyang.cjyun.org/app/streamradio/138
-襄阳综合,http://A/ku9/js/web.js?id=https://xiangyang.cjyun.org/app/streamradio/142
-襄阳公共,http://A/ku9/js/web.js?id=https://xiangyang.cjyun.org/app/streamradio/130
-十堰新闻,http://A/ku9/js/web.js?id=https://www.syiptv.com/tv?station_id=1
-十堰经济旅游,http://A/ku9/js/web.js?id=https://www.syiptv.com/tv?station_id=3
-十堰新闻,http://A/ku9/js/web.js?id=http://52zb.online/xzb/sytv.php?id=1
-十堰经济旅游,http://A/ku9/js/web.js?id=http://52zb.online/xzb/sytv.php?id=3
-荆门新闻综合,http://A/ku9/js/web.js?id=https://www.jmtv.com.cn/folder48/folder50/folder62
-孝感综合,http://A/ku9/js/web.js?id=https://share.xgrb.cn/live_detail?newsid=25009136_xgrb
-孝感生活,http://A/ku9/js/web.js?id=https://share.xgrb.cn/live_detail?newsid=25009684_xgrb
-黄冈广播电视,http://A/ku9/js/web.js?id=http://m-huanggang.cjyun.org/zhibo?2022
-鄂州1,http://A/ku9/js/web.js?id=https://app.iezhou.cn/application/tvradio/h5/detail.html?type=tv%26id=37
-鄂州2,http://A/ku9/js/web.js?id=https://app.iezhou.cn/application/tvradio/h5/detail.html?type=tv%26id=36
-荆州新闻综合,http://A/ku9/js/web.js?id=http://m-jingzhou.cjyun.org/dszb
-咸宁新闻综合,http://A/ku9/js/web.js?id=https://app.cjyun.org.cn/video/videojs/index?site_id=10140%26id=91%26page=canvas%26live_type=1
-咸宁经济生活,http://A/ku9/js/web.js?id=https://app.cjyun.org.cn/video/videojs/index?site_id=10140%26id=80%26page=canvas%26live_type=1
+
 江苏,#genre#,JS=https://ihihbjiq.github.io/ku9/js/webview.js
 江苏卫视4K,http://A/ku9/js/web.js?id=https://live.jstv.com?channelId=676
 江苏卫视,http://A/ku9/js/web.js?id=https://live.jstv.com?channelId=670
