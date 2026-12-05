@@ -73,7 +73,7 @@ happy站台,https://iptv.catvod.com/douyin/872804600
 
 📺央卫网络,#genre#
 CCTV1,http://121.57.88.206:898/hls/1/index.m3u8
-CCTV2,https://iptv.catvod.com/douyin/nuanxinnengl
+CCTV2,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 CCTV3,http://59.172.112.202:8000/hls/3/index.m3u8 
 CCTV4,http://121.57.88.206:898/hls/4/index.m3u8
 CCTV4欧洲,http://175.24.134.198:1234/608807419
