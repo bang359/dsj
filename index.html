@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -96,6 +97,48 @@ video::-webkit-media-controls-overlay-play-button{display:none!important}
   .flip-dividers{gap:10px;padding:0 1px}
   .flip-divider{width:4px!important;height:4px!important}
 }
+/* ===== 新增：自定义测试源 面板样式 ===== */
+.top-bar{gap:6px}
+.top-btn{color:#7fc4ff;background:#22303f;border:1px solid #35506b;border-radius:14px;padding:2px 10px;font-size:12px;cursor:pointer;user-select:none;white-space:nowrap;flex-shrink:0;line-height:16px}
+.top-btn:hover{background:#2c4054;color:#a8dcff}
+.top-btn:active{transform:scale(.95)}
+.app-download{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.src-mask{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.74);z-index:2147483000;display:none;align-items:center;justify-content:center;padding:14px}
+.src-mask.show{display:flex}
+.src-panel{width:100%;max-width:470px;max-height:88vh;overflow-y:auto;background:#181818;border:1px solid #2c2c2c;border-radius:12px;padding:16px;color:#ddd;box-shadow:0 18px 50px rgba(0,0,0,.65);-webkit-overflow-scrolling:touch}
+.src-title{display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:600;margin-bottom:4px;color:#fff}
+.src-close{color:#888;font-size:22px;line-height:1;cursor:pointer;padding:0 2px 0 8px}
+.src-close:hover{color:#ff6b6b}
+.src-sub{font-size:11px;color:#6b7a8a;margin-bottom:14px;line-height:1.6}
+.src-field{margin-bottom:10px}
+.src-label{font-size:11px;color:#8b98a8;margin-bottom:5px;display:block}
+.src-input,.src-textarea{width:100%;background:#0f0f0f;border:1px solid #2c2c2c;border-radius:7px;color:#e8e8e8;padding:9px 10px;font-size:13px;font-family:inherit;outline:none;box-sizing:border-box}
+.src-input:focus,.src-textarea:focus{border-color:#4a90e2;box-shadow:0 0 0 2px rgba(74,144,226,.15)}
+.src-textarea{min-height:76px;resize:vertical;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.6}
+.src-hint{font-size:11px;color:#6b7a8a;line-height:1.7;margin-top:5px}
+.src-hint b{color:#8fb8dd;font-weight:600}
+.src-type{display:inline-block;font-size:10px;padding:1px 7px;border-radius:10px;background:#22303f;color:#7fc4ff;margin-left:5px;vertical-align:1px}
+.src-type.bad{background:#3a2222;color:#ff9a9a}
+.src-actions{display:flex;gap:8px;margin-top:12px}
+.src-btn{flex:1;padding:10px 8px;border-radius:8px;border:none;font-size:13px;cursor:pointer;font-weight:600;background:#2a2a2a;color:#ddd;font-family:inherit}
+.src-btn.primary{background:#4a90e2;color:#fff}
+.src-btn.good{background:#1f7a4d;color:#fff}
+.src-btn:hover{filter:brightness(1.12)}
+.src-btn:active{transform:translateY(1px)}
+.src-sep{border-top:1px solid #262626;margin:16px 0 12px}
+.src-sec{font-size:12px;color:#9aa8b8;margin-bottom:8px;font-weight:600}
+.src-list{margin-top:4px}
+.src-item{display:flex;align-items:center;gap:7px;background:#111;border:1px solid #242424;border-radius:7px;padding:7px 9px;margin-bottom:6px;font-size:12px}
+.src-item-name{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#cfd8e3}
+.src-item-play{color:#4ad;cursor:pointer;flex-shrink:0;padding:0 2px}
+.src-item-del{color:#ff6b6b;cursor:pointer;flex-shrink:0;font-size:15px;line-height:1;padding:0 2px}
+.src-empty{font-size:12px;color:#5b6779;padding:8px 2px}
+.custom-channel{border-left:2px solid #1f7a4d}
+.channel-del{color:#ff8a8a;font-size:16px;line-height:1;padding:0 3px;flex-shrink:0;opacity:.7;font-weight:700}
+.channel-del:hover{opacity:1}
+.channel.active .channel-del{color:#fff;opacity:.9}
+.ds-toast{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(20,20,20,.95);border:1px solid #333;color:#eee;font-size:13px;padding:11px 18px;border-radius:9px;z-index:2147483600;opacity:0;transition:opacity .2s;pointer-events:none;max-width:80vw;text-align:center;line-height:1.5}
+.ds-toast.show{opacity:1}
 </style>
 </head>
 <body>
@@ -123,12 +166,64 @@ video::-webkit-media-controls-overlay-play-button{display:none!important}
   </div>
   <div class="channel-box">
     <div class="top-bar">
+      <span class="top-btn" id="btnAddSource">＋ 添加直播源</span>
       <a href="https://www.lequxiang.com.cn/down.php/85b57c9e792605c78b91dd72a5b0079d.apk" target="_blank" class="app-download">电视家重生APP下载</a>
       <div class="donate"><a href="https://raw.githubusercontent.com/bang359/dsj/main/wx.png" target="_blank">打赏支持</a></div>
     </div>
     <div class="channel-list" id="list"></div>
   </div>
 </div>
+
+<!-- ===== 新增：自定义测试源 面板 ===== -->
+<div class="src-mask" id="srcMask">
+  <div class="src-panel" id="srcPanel">
+    <div class="src-title">
+      <span>添加测试直播源</span>
+      <span class="src-close" id="srcClose">×</span>
+    </div>
+    <div class="src-sub">添加后会出现在左侧「我的测试源」分组，保存在本机浏览器，刷新不丢。支持 m3u8 / flv / ts / mp4 直链。</div>
+
+    <div class="src-field">
+      <label class="src-label">频道名称（可留空自动命名）</label>
+      <input class="src-input" id="csName" type="text" placeholder="例如：湖北卫视-测试">
+    </div>
+
+    <div class="src-field">
+      <label class="src-label">直播源地址<span class="src-type" id="csType">等待输入</span></label>
+      <input class="src-input" id="csUrl" type="text" spellcheck="false" placeholder="https://xxx.com/live/xxx.m3u8">
+      <div class="src-hint" id="csHint">以 <b>http://</b> 或 <b>https://</b> 开头。网页播放页 / web.js 壳地址不是流地址，不能直接播放。</div>
+    </div>
+
+    <div class="src-actions">
+      <button class="src-btn good" id="csTestBtn">立即测试播放</button>
+      <button class="src-btn primary" id="csSaveBtn">保存到列表</button>
+    </div>
+
+    <div class="src-sep"></div>
+    <div class="src-sec">批量导入</div>
+    <div class="src-field">
+      <textarea class="src-textarea" id="csBatch" placeholder="每行一条，两种格式都认：&#10;凤凰卫视,https://xxx/1.m3u8&#10;https://xxx/2.m3u8&#10;（也支持直接粘贴 m3u 内容）"></textarea>
+    </div>
+    <div class="src-actions">
+      <button class="src-btn" id="csFileBtn">选择本地 txt / m3u</button>
+      <button class="src-btn" id="csBatchBtn">导入上面的文本</button>
+    </div>
+    <div class="src-field" style="margin-top:10px">
+      <label class="src-label">或从远程列表地址导入</label>
+      <input class="src-input" id="csRemote" type="text" spellcheck="false" placeholder="https://xxx.com/list.txt">
+      <div class="src-actions">
+        <button class="src-btn" id="csRemoteBtn">拉取并导入</button>
+      </div>
+    </div>
+    <input type="file" id="csFile" accept=".txt,.m3u,.m3u8,text/plain" style="display:none">
+
+    <div class="src-sep"></div>
+    <div class="src-sec">已添加的测试源<span id="csCount" style="color:#6b7a8a;font-weight:400"></span></div>
+    <div class="src-list" id="csList"></div>
+  </div>
+</div>
+<div class="ds-toast" id="dsToast"></div>
+
 <script>
 const Security = {
   validateUrl: function(url) {
@@ -1074,12 +1169,415 @@ document.addEventListener('DOMContentLoaded',()=>{
       }
     });
     
+    // 新增：把用户自己添加的测试源插到列表最顶部
+    try { renderCustomChannels(); } catch (e) {}
+
     requestAnimationFrame(() => {
-      const first = document.querySelector('.channel');
+      const first = document.querySelector('.channel:not(.custom-channel)');
       if (first) first.click();
     });
   }
   
+  /* ================== 新增模块：自定义测试源 ================== */
+  var CUSTOM_KEY = 'dsjcs_custom_sources_v1';
+  var CUSTOM_MAX = 300;
+  var customSources = [];
+  var DEFAULT_HINT = '以 <b>http://</b> 或 <b>https://</b> 开头。网页播放页 / web.js 壳地址不是流地址，不能直接播放。';
+
+  function dsToast(msg, ms) {
+    var t = document.getElementById('dsToast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(dsToast._tm);
+    dsToast._tm = setTimeout(function () { t.classList.remove('show'); }, ms || 1700);
+  }
+
+  function loadCustomChannels() {
+    try {
+      var raw = localStorage.getItem(CUSTOM_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(arr)) arr = [];
+      customSources = arr.filter(function (c) {
+        return c && c.url && Security.validateUrl(c.url);
+      }).map(function (c) {
+        return {
+          id: c.id || Security.generateId(),
+          name: (c.name || '测试源').slice(0, 100),
+          url: c.url,
+          ts: c.ts || Date.now()
+        };
+      }).slice(0, CUSTOM_MAX);
+    } catch (e) { customSources = []; }
+    return customSources;
+  }
+
+  function saveCustomChannels() {
+    try { localStorage.setItem(CUSTOM_KEY, JSON.stringify(customSources)); } catch (e) { dsToast('浏览器存储已满，无法保存'); }
+  }
+
+  function guessNameFromUrl(u) {
+    try {
+      var seg = String(u).split('?')[0].split('#')[0].split('/');
+      var last = seg[seg.length - 1] || '';
+      last = last.replace(/\.(m3u8|flv|ts|mp4|txt)$/i, '');
+      try { last = decodeURIComponent(last); } catch (e) {}
+      return last ? last.slice(0, 40) : ('测试源 ' + (customSources.length + 1));
+    } catch (e) { return '测试源 ' + (customSources.length + 1); }
+  }
+
+  // 统一解析：支持 名称,地址 / 纯地址 / 标准 m3u
+  function parsePlaylistText(txt) {
+    var out = [];
+    var lines = String(txt || '').split(/\r?\n/);
+    var pending = '';
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].trim();
+      if (!line) continue;
+      if (line.indexOf('#EXTINF') === 0) {
+        var ci = line.lastIndexOf(',');
+        pending = ci >= 0 ? line.substring(ci + 1).trim() : '';
+        if (!pending) {
+          var nm = line.match(/tvg-name="([^"]*)"/i);
+          if (nm) pending = nm[1];
+        }
+        continue;
+      }
+      if (line.charAt(0) === '#') continue;
+      if (/^https?:\/\//i.test(line)) {
+        out.push({ name: (pending || guessNameFromUrl(line)), url: line });
+        pending = '';
+        continue;
+      }
+      if (line.indexOf(',') > 0) {
+        var p = null;
+        try { p = parseChannelLine(line); } catch (e) { p = null; }
+        if (p && p.type === 'channel') {
+          out.push({ name: p.name, url: p.url });
+        } else {
+          var c = line.indexOf(',');
+          var n2 = line.substring(0, c).trim();
+          var u2 = line.substring(c + 1).trim();
+          if (n2 && /^https?:\/\//i.test(u2)) out.push({ name: n2.slice(0, 100), url: u2 });
+        }
+      }
+    }
+    return out;
+  }
+
+  function addSources(arr) {
+    var ok = 0, dup = 0, bad = 0, full = 0;
+    (arr || []).forEach(function (it) {
+      if (customSources.length >= CUSTOM_MAX) { full++; return; }
+      var n = String((it && it.name) || '').trim().slice(0, 100);
+      var u = String((it && it.url) || '').trim();
+      if (!Security.validateUrl(u)) { bad++; return; }
+      if (n && !Security.validateChannelName(n)) n = '';
+      if (customSources.some(function (c) { return c.url === u; })) { dup++; return; }
+      customSources.push({ id: Security.generateId(), name: n || guessNameFromUrl(u), url: u, ts: Date.now() });
+      ok++;
+    });
+    if (ok) {
+      saveCustomChannels();
+      renderCustomChannels();
+      renderPanelList();
+    }
+    if (full) dsToast('最多保存 ' + CUSTOM_MAX + ' 条，已超出上限');
+    return { ok: ok, dup: dup, bad: bad };
+  }
+
+  function removeCustomSource(id) {
+    var target = null;
+    for (var i = 0; i < customSources.length; i++) {
+      if (customSources[i].id === id) { target = customSources[i]; break; }
+    }
+    if (!target) return;
+    if (!confirm('删除「' + target.name + '」？')) return;
+    customSources = customSources.filter(function (c) { return c.id !== id; });
+    saveCustomChannels();
+    renderCustomChannels();
+    renderPanelList();
+  }
+
+  // 渲染到左侧频道列表（插在最顶部）
+  function renderCustomChannels() {
+    if (!list) return;
+    var oldG = document.getElementById('customGenre');
+    if (oldG && oldG.parentNode) oldG.parentNode.removeChild(oldG);
+    var oldW = document.getElementById('customWrap');
+    if (oldW && oldW.parentNode) oldW.parentNode.removeChild(oldW);
+    if (!customSources.length) return;
+
+    var genre = document.createElement('div');
+    genre.className = 'genre';
+    genre.id = 'customGenre';
+    genre.textContent = '我的测试源 · ' + customSources.length;
+
+    var wrap = document.createElement('div');
+    wrap.id = 'customWrap';
+
+    customSources.forEach(function (ch) {
+      var item = document.createElement('div');
+      item.className = 'channel custom-channel';
+      item.setAttribute('data-sid', ch.id);
+
+      var logo = document.createElement('img');
+      logo.className = 'channel-logo';
+      logo.alt = '';
+      var lg = '';
+      try { lg = getChannelLogo(ch.name); } catch (e) { lg = ''; }
+      if (lg) {
+        logo.src = lg;
+        logo.onerror = function () { logo.style.display = 'none'; };
+      } else {
+        logo.style.display = 'none';
+      }
+      item.appendChild(logo);
+
+      var nameSpan = document.createElement('span');
+      nameSpan.className = 'channel-name';
+      Security.setText(nameSpan, ch.name);
+      item.appendChild(nameSpan);
+
+      var err = document.createElement('div');
+      err.className = 'channel-error';
+      Security.setText(err, '源无效');
+      item.appendChild(err);
+
+      var del = document.createElement('span');
+      del.className = 'channel-del';
+      del.textContent = '×';
+      del.title = '删除';
+      del.onclick = function (e) {
+        if (e) { e.stopPropagation(); e.preventDefault(); }
+        removeCustomSource(ch.id);
+      };
+      item.appendChild(del);
+
+      item.onclick = function () {
+        document.querySelectorAll('.channel').forEach(function (n) { n.classList.remove('active'); });
+        item.classList.add('active');
+        play(item, err, ch.url);
+      };
+
+      if (core && core.originalUrl === ch.url) item.classList.add('active');
+      wrap.appendChild(item);
+    });
+
+    list.insertBefore(wrap, list.firstChild);
+    list.insertBefore(genre, wrap);
+  }
+
+  // 渲染到面板内的“已添加”列表
+  function renderPanelList() {
+    var box = document.getElementById('csList');
+    var cnt = document.getElementById('csCount');
+    if (!box) return;
+    box.innerHTML = '';
+    if (cnt) cnt.textContent = customSources.length ? '（' + customSources.length + '）' : '';
+    if (!customSources.length) {
+      var em = document.createElement('div');
+      em.className = 'src-empty';
+      em.textContent = '还没有添加任何测试源';
+      box.appendChild(em);
+      return;
+    }
+    customSources.slice().reverse().forEach(function (ch) {
+      var row = document.createElement('div');
+      row.className = 'src-item';
+
+      var nm = document.createElement('span');
+      nm.className = 'src-item-name';
+      nm.textContent = ch.name;
+      nm.title = ch.url;
+      row.appendChild(nm);
+
+      var pl = document.createElement('span');
+      pl.className = 'src-item-play';
+      pl.textContent = '播放';
+      pl.onclick = function () {
+        closeSourcePanel();
+        var el = null;
+        document.querySelectorAll('.custom-channel').forEach(function (n) {
+          n.classList.remove('active');
+          if (n.getAttribute('data-sid') === ch.id) el = n;
+        });
+        if (el) el.classList.add('active');
+        play(el, null, ch.url);
+        dsToast('正在播放：' + ch.name);
+      };
+      row.appendChild(pl);
+
+      var dl = document.createElement('span');
+      dl.className = 'src-item-del';
+      dl.textContent = '×';
+      dl.onclick = function () { removeCustomSource(ch.id); };
+      row.appendChild(dl);
+
+      box.appendChild(row);
+    });
+  }
+
+  function updateTypeTag() {
+    var el = document.getElementById('csType');
+    var hint = document.getElementById('csHint');
+    var uEl = document.getElementById('csUrl');
+    if (!el || !uEl) return;
+    var u = uEl.value.trim();
+    if (!u) {
+      el.textContent = '等待输入';
+      el.className = 'src-type';
+      if (hint) hint.innerHTML = DEFAULT_HINT;
+      return;
+    }
+    var isWebPage = /\/(?:web|webview)\.js|\.js\?id=|topy\.tv|yangshipin|\.html?(?:$|\?)/i.test(u);
+    if (isWebPage) {
+      el.textContent = '网页地址';
+      el.className = 'src-type bad';
+      if (hint) hint.innerHTML = '<b>这不是流地址</b>：网页 / 外壳脚本无法被播放器直接解码，请换成 .m3u8 / .flv / .ts 直链。';
+      return;
+    }
+    var t = detectType(u);
+    var map = { hls: 'HLS · m3u8', flv: 'FLV', ts: 'TS 流', normal: '直链 / 其它' };
+    el.textContent = map[t] || '未知';
+    el.className = 'src-type';
+    if (hint) hint.innerHTML = '识别为可直接播放的流，点「立即测试播放」验证能否出画面。';
+  }
+
+  function testCurrentSource() {
+    var u = (document.getElementById('csUrl').value || '').trim();
+    if (!Security.validateUrl(u)) { dsToast('地址必须以 http:// 或 https:// 开头'); return; }
+    closeSourcePanel();
+    play(null, null, u);
+    dsToast('正在测试：' + (u.split('?')[0].split('/').pop() || u).slice(0, 30), 2200);
+  }
+
+  function saveCurrentSource() {
+    var n = (document.getElementById('csName').value || '').trim();
+    var u = (document.getElementById('csUrl').value || '').trim();
+    if (!u) { dsToast('请先填写直播源地址'); return; }
+    var r = addSources([{ name: n, url: u }]);
+    if (r.ok) {
+      dsToast('已保存，左侧「我的测试源」可见');
+      document.getElementById('csName').value = '';
+      document.getElementById('csUrl').value = '';
+      updateTypeTag();
+    } else if (r.dup) {
+      dsToast('这个地址已经添加过了');
+    } else {
+      dsToast('地址无效，需要 http:// 或 https:// 开头');
+    }
+  }
+
+  function importFromFile(file) {
+    if (!file) return;
+    if (file.size > 2 * 1024 * 1024) { dsToast('文件超过 2MB，请拆分后再导入'); return; }
+    var fr = new FileReader();
+    fr.onload = function () {
+      var arr = parsePlaylistText(String(fr.result || ''));
+      if (!arr.length) { dsToast('没解析到可用频道'); return; }
+      var r = addSources(arr);
+      dsToast('导入完成：新增 ' + r.ok + ' 条' + (r.dup ? '，重复 ' + r.dup : '') + (r.bad ? '，无效 ' + r.bad : ''), 2400);
+    };
+    fr.onerror = function () { dsToast('文件读取失败'); };
+    fr.readAsText(file, 'utf-8');
+  }
+
+  function importFromRemote() {
+    var u = (document.getElementById('csRemote').value || '').trim();
+    if (!Security.validateUrl(u)) { dsToast('请输入 http(s) 开头的列表地址'); return; }
+    dsToast('正在拉取列表…', 10000);
+    var idx = 0;
+    (function attempt() {
+      var target = idx === 0 ? u : proxies[idx](u);
+      fetch(target, { cache: 'no-store' })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.text();
+        })
+        .then(function (txt) {
+          if (txt.length > 2000000) throw new Error('内容过大');
+          var arr = parsePlaylistText(txt);
+          if (!arr.length) throw new Error('没解析到频道');
+          var r2 = addSources(arr);
+          dsToast('导入完成：新增 ' + r2.ok + ' 条' + (r2.dup ? '，重复 ' + r2.dup : '') + (r2.bad ? '，无效 ' + r2.bad : ''), 2400);
+          if (r2.ok) document.getElementById('csRemote').value = '';
+        })
+        .catch(function (e) {
+          idx++;
+          if (idx < proxies.length) { attempt(); return; }
+          dsToast('拉取失败：' + ((e && e.message) || '网络错误') + '。可下载后选本地文件导入。', 2800);
+        });
+    })();
+  }
+
+  function openSourcePanel() {
+    loadCustomChannels();
+    renderPanelList();
+    updateTypeTag();
+    var m = document.getElementById('srcMask');
+    if (m) m.classList.add('show');
+  }
+
+  function closeSourcePanel() {
+    var m = document.getElementById('srcMask');
+    if (m) m.classList.remove('show');
+  }
+
+  (function bindSourcePanel() {
+    var btn = document.getElementById('btnAddSource');
+    if (btn) btn.addEventListener('click', openSourcePanel);
+
+    var cl = document.getElementById('srcClose');
+    if (cl) cl.addEventListener('click', closeSourcePanel);
+
+    var mask = document.getElementById('srcMask');
+    if (mask) mask.addEventListener('click', function (e) { if (e.target === mask) closeSourcePanel(); });
+
+    var t = document.getElementById('csTestBtn');
+    if (t) t.addEventListener('click', testCurrentSource);
+
+    var s = document.getElementById('csSaveBtn');
+    if (s) s.addEventListener('click', saveCurrentSource);
+
+    var uEl = document.getElementById('csUrl');
+    if (uEl) {
+      uEl.addEventListener('input', updateTypeTag);
+      uEl.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); saveCurrentSource(); }
+      });
+    }
+
+    var nEl = document.getElementById('csName');
+    if (nEl) nEl.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); if (uEl) uEl.focus(); }
+    });
+
+    var bBtn = document.getElementById('csBatchBtn');
+    if (bBtn) bBtn.addEventListener('click', function () {
+      var txt = document.getElementById('csBatch').value || '';
+      if (!txt.trim()) { dsToast('先粘贴内容'); return; }
+      var arr = parsePlaylistText(txt);
+      if (!arr.length) { dsToast('没解析到可用频道'); return; }
+      var r = addSources(arr);
+      dsToast('导入完成：新增 ' + r.ok + ' 条' + (r.dup ? '，重复 ' + r.dup : '') + (r.bad ? '，无效 ' + r.bad : ''), 2400);
+      if (r.ok) document.getElementById('csBatch').value = '';
+    });
+
+    var fBtn = document.getElementById('csFileBtn');
+    var fEl = document.getElementById('csFile');
+    if (fBtn && fEl) {
+      fBtn.addEventListener('click', function () { fEl.click(); });
+      fEl.addEventListener('change', function () {
+        importFromFile(fEl.files && fEl.files[0]);
+        fEl.value = '';
+      });
+    }
+
+    var rBtn = document.getElementById('csRemoteBtn');
+    if (rBtn) rBtn.addEventListener('click', importFromRemote);
+  })();
+
   function loadChannels() {
     const sourceUrl = 'https://raw.githubusercontent.com/bang359/dsj/main/iphone.txt';
     if (!Security.validateUrl(sourceUrl)) {
@@ -1142,6 +1640,10 @@ document.addEventListener('DOMContentLoaded',()=>{
         }
       });
   }
+  // 新增：优先渲染本机保存的测试源（远端列表拉取失败也能用）
+  loadCustomChannels();
+  try { renderCustomChannels(); } catch (e) {}
+
   loadChannels();
 });
 </script>
