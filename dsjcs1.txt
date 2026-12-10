@@ -85,7 +85,9 @@ CCTV6电影,https://iptv.catvod.com/douyin/cctv6cinema
 CCTV3,https://iptv.catvod.com/douyin/662843050230
 CCTV9,https://iptv.catvod.com/douyin/48025733893
 CCTV17,https://iptv.catvod.com/douyin/783811579858
-CCTV1,https://iptv.catvod.com/douyin/CCTV1
+CCTV10,https://iptv.catvod.com/douyin/23265780613
+CCTV15,https://iptv.catvod.com/douyin/cctvleling
+广东卫视,https://iptv.catvod.com/douyin/185300486
 蔡甸广场,https://tv.ygo233.top/relay/gdy-2006-3165.m3u8
 九派新闻,https://iptv.catvod.com/douyin/jiupainews
 极目新闻,https://iptv.catvod.com/douyin/915896692100
