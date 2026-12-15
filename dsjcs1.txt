@@ -87,11 +87,14 @@ CCTV9,https://iptv.catvod.com/douyin/48025733893
 CCTV17,https://iptv.catvod.com/douyin/783811579858
 CCTV10,https://iptv.catvod.com/douyin/23265780613
 CCTV15,https://iptv.catvod.com/douyin/cctvleling
+CCTV1,https://iptv.catvod.com/douyin/cctv1
+国家地理,https://iptv.catvod.com/douyin/dili360
 广东卫视,https://iptv.catvod.com/douyin/185300486
 蔡甸广场,https://tv.ygo233.top/relay/gdy-2006-3165.m3u8
 九派新闻,https://iptv.catvod.com/douyin/jiupainews
 极目新闻,https://iptv.catvod.com/douyin/915896692100
 看看新闻,https://iptv.catvod.com/douyin/kknews
+经视直播,https://iptv.catvod.com/douyin/jszb
 维度新闻,https://iptv.catvod.com/douyin/975107749
 东西湖发布,https://iptv.catvod.com/douyin/wuhanlkgrmt
 万岁山,https://iptv.catvod.com/douyin/Wansuishan
