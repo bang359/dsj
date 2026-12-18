@@ -174,7 +174,8 @@ CCTV卫生健康
 陕西卫视,http://112.27.5.218:9901/tsfile/live/faacts/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视,http://218.81.0.25:3000/738910535  
 内蒙古卫视,http://121.57.88.206:898/hls/19/index.m3u8  
-云南卫视,http://221.226.51.220:50081/newlive/live/hls/33/live.m3u8  
+云南卫视,http://221.226.51.220:50081/newlive/live/hls/33/live.m3u8
+贵州卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8  
 山西卫视,http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
 青海卫视,http://218.81.0.25:3000/947472506
 甘肃卫视,http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0 
