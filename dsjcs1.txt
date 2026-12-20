@@ -21,7 +21,7 @@ dsjcs.de5.net,https://gh-proxy.org/https://github.com/bang359/dsj/raw/main/dasha
 ❤️深圳卫视4K,https://meilikeai.cn/3hvnwbnw
 ❤️北京卫视4K,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 ❤️广东卫视4K,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
-❤️四川卫视4K,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+❤️四川卫视4K,https://my5353.com/sc4k
 ❤️山东卫视4K,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
 ❤️河南卫视4K,http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws
 ❤️南国都市4K,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
