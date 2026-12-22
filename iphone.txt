@@ -1,14 +1,14 @@
 🌈澎湃景区 (2026/4/20上线),https://play-a2.quklive.com/live/1765245429980053.m3u8
 🎵网络热曲（默认自动播放-注意流量),https://www.cunshao.com/666666/api/pc.php
 ❤️永久维护-觉得好用-请打赏观看,https://gh-proxy.org/https://github.com/bang359/dsj/raw/main/dashang.mp4
-中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
+寰宇新闻,http://nmk.ioapk.com:5050/of-litv-longturn14/index.m3u8
 民视新闻,https://livedata.cloudokyo.cloud/hls/094041f3-7cb6-4dd1-a2e6-de1b1e6c8d29/hls_1080p/video.m3u8
 NTD,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 TVB plus,https://vdm6-hw.nbgdsygs.com/live/h6-2.m3u8
-CCTV2,https://iptv.catvod.com/douyin/nuanxinnengl
-CCTV13,https://iptv.catvod.com/douyin/CMG_yangshipin
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.m3u8
+凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 湖南卫视 
 东方卫视 
