@@ -1063,7 +1063,26 @@ CINEMAX
 
 TVB DRAMA,https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
 翡翠台4K,https://cdn3.indevs.in/stream/tvb/fct4k/ 
-娱乐新闻 
+娱乐新闻,http://103.38.82.178:5006/proxy/cp-0deb8e5eb034b4da.m3u8
+
+经典电影台,http://ksyun-hdllive.miglass.mi.com/live/acmwb2z3h9p6zfrpx6nzwg83hctznpprv3frawywgrrj64hctj68gu6krj9b.flv
+千禧经典,http://ksyun-hdllive.miglass.mi.com/live/uemxzduw9uuc9y56jx6ggv5ua6uu3v8jwub7hyb6ktbmpdjz6qe4vpewb5b9.flv
+TVB处境剧,http://ksyun-hdllive.miglass.mi.com/live/87667vd4ms3sws6ugwcgaymygprqt6cqg6ysaumphtz93mgm8z4b2xw9y7h6.flv
+美亚电影台,http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+TVB黃金華劇,http://ksyun-hdllive.miglass.mi.com/live/wp746d8wv8hf2rgygyxpn488vvqcjhmfcy8gmsa7kpb95v6sewndzrqpa3ue.flv
+亚视经典剧,http://ksyun-hdllive.miglass.mi.com/live/vkwnwjnwgmw4dn9ehcu5gek2gbq5hxxwezye7a3w3w8bfgx2yjju9xaknp8p.flv
+MyTvSuper,http://ksyun-hdllive.miglass.mi.com/live/xr9kbc5erp9xq8bhjkr8tujeaq33u6e6q5tb878bdvdw3dg6whpyza57wgct.flv
+super综艺游戏节目,http://ksyun-hdllive.miglass.mi.com/live/7v5yusry7cu5bxk5u89uzd7c3a5e3cb4h35erneeunyc6fndk4faba6wbr4w.flv
+super爱回家,http://ksyun-hdllive.miglass.mi.com/live/ua83nn7an5nqvbr8jqwnas6jws7pppp5hjgbfaavn74rbvpwgszzd2gc8ppn.flv
+TVB18台,http://ksyun-hdllive.miglass.mi.com/live/7gqwrwz4r299e9kdrhyhudaxm2g7fbc7tn5tu3qumcmattmet6gphmmnf678.flv
+娱乐新闻,http://ksyun-hdllive.miglass.mi.com/live/83gngy9fajuygjxcu6pmp3mqyt4pg8urk5bqp2vn6d2tx6x2rkawnet2g68h.flv
+TVB处境剧,http://ksyun-hdllive.miglass.mi.com/live/87667vd4ms3sws6ugwcgaymygprqt6cqg6ysaumphtz93mgm8z4b2xw9y7h6.flv
+美亚电影台,http://ksyun-hdllive.miglass.mi.com/live/22cnz9wywkr8fk2uu79bv5xb7x54dddhbygyezka6epb3ftqw4p47j5k93vt.flv
+亚视经典剧,http://ksyun-hdllive.miglass.mi.com/live/vkwnwjnwgmw4dn9ehcu5gek2gbq5hxxwezye7a3w3w8bfgx2yjju9xaknp8p.flv
+MyTvSuper,http://ksyun-hdllive.miglass.mi.com/live/xr9kbc5erp9xq8bhjkr8tujeaq33u6e6q5tb878bdvdw3dg6whpyza57wgct.flv
+super综艺游戏节目,http://ksyun-hdllive.miglass.mi.com/live/7v5yusry7cu5bxk5u89uzd7c3a5e3cb4h35erneeunyc6fndk4faba6wbr4w.flv
+super爱回家,http://ksyun-hdllive.miglass.mi.com/live/ua83nn7an5nqvbr8jqwnas6jws7pppp5hjgbfaavn74rbvpwgszzd2gc8ppn.flv
+
 TVB https://cdn.qd.je/163189.php?id=tvb1
 TVBj1 https://cdn.qd.je/163189.php?id=j1
 翡翠剧集台 https://cdn.qd.je/163189.php?id=tvbd
@@ -1128,7 +1147,8 @@ TVB星河,http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive
 中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 中天亚洲  
 中天综合  
-中天娱乐  
+中天娱乐
+寰宇新闻,https://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv  
 寰宇新闻,https://my5353.com/hyxw
 寰宇台湾
 民视新闻,https://livedata.cloudokyo.cloud/hls/094041f3-7cb6-4dd1-a2e6-de1b1e6c8d29/hls_1080p/video.m3u8 
@@ -1140,24 +1160,24 @@ TVBS新闻
 年代新闻 
 三立新闻 
 台视新闻 
-民视新闻,http://211.72.174.95:8117/0.ts$原生解码最佳
-中视,http://211.72.174.95:8113/0.ts$原生解码最佳
-华视,http://211.72.174.95:8114/0.ts$原生解码最佳
-公视,http://211.72.174.95:8116/0.ts$原生解码最佳
-民视,http://211.72.174.95:8115/0.ts$原生解码最佳
-台视,http://211.72.174.95:8112/0.ts$原生解码最佳
-民视,rtmp://f13h.mine.nu/sat/tv051
-台视,rtmp://f13h.mine.nu/sat/tv071
-中视,rtmp://f13h.mine.nu/sat/tv091
-华视,rtmp://f13h.mine.nu/sat/tv111
-纬来体育,rtmp://f13h.mine.nu/sat/tv721
-纬来育乐,rtmp://f13h.mine.nu/sat/tv701
-纬来日本,rtmp://f13h.mine.nu/sat/tv771
-东森超视,rtmp://f13h.mine.nu/sat/tv331
-MoMo综合,rtmp://f13h.mine.nu/sat/tv761
-DAZN1,rtmp://f13h.mine.nu/sat/tv731
-DAZN2,rtmp://f13h.mine.nu/sat/tv741
- 
+CATCHPLAY电影台,http://167.88.62.43:64003/0.ts 
+ATX,http://167.88.62.43:64001/0.ts
+日本新闻,http://167.88.62.43:64002/0.ts
+astro QJ,http://167.88.62.43:64004/0.ts
+SBS plus,http://167.88.62.43:64006/0.ts
+中视经典,http://167.88.62.43:64008/0.ts
+中视箐采,http://167.88.62.43:64009/0.ts
+国家地理,http://167.88.62.43:64010/0.ts
+M net,http://167.88.62.43:64015/0.ts
+D max,http://167.88.62.43:64016/0.ts
+美食星球,http://167.88.62.43:64017/0.ts
+非凡新闻,http://167.88.62.43:64018/0.ts
+K tv,http://167.88.62.43:64020/0.ts
+F tv,http://167.88.62.43:64022/0.ts
+sky sport,http://167.88.62.43:64023/0.ts
+F tv1,http://167.88.62.43:64026/0.ts
+sbs sport,http://167.88.62.43:64029/0.ts
+
 Taiwan+,https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8
 NTD,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
