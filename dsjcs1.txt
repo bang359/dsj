@@ -756,15 +756,15 @@ CGTN纪录,http://gslbserv.itv.cmvideo.cn:80/8428799834696888424/1.m3u8?channel-
 湖南国际 
 郴州综合,http://demo1.ruisilink.top:9000/rtp/239.76.253.75:9000$电信
 
-💚江苏卫视,http://59.172.112.202:8000/hls/20/index.m3u8
-江苏新闻,http://106.52.119.159:1234/626064693
-江苏体育,http://106.52.119.159:1234/626064707
-江苏城市,http://106.52.119.159:1234/626064714
-江苏国际,http://106.52.119.159:1234/626064674
-江苏教育,http://106.52.119.159:1234/628008321
-江苏影视,http://106.52.119.159:1234/626064697
-江苏综艺,http://106.52.119.159:1234/626065193
-优漫卡通,http://106.52.119.159:1234/626064703 
+💚江苏卫视,http://175.30.70.67:8088/proxy/jstv-670.m3u8#http://59.172.112.202:8000/hls/20/index.m3u8
+江苏新闻,http://175.30.70.67:8088/proxy/jstv-668.m3u8
+江苏体育,http://175.30.70.67:8088/proxy/jstv-665.m3u8
+江苏城市,http://175.30.70.67:8088/proxy/jstv-669.m3u8
+江苏国际,http://175.30.70.67:8088/proxy/jstv-671.m3u8
+江苏教育,http://175.30.70.67:8088/proxy/jstv-666.m3u8
+江苏影视,http://175.30.70.67:8088/proxy/jstv-664.m3u8
+江苏综艺,http://175.30.70.67:8088/proxy/jstv-663.m3u8
+优漫卡通,http://175.30.70.67:8088/proxy/jstv-667.m3u8
 苏州4k,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 苏州新闻综合,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 苏州社会经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
@@ -850,11 +850,11 @@ CGTN纪录,http://gslbserv.itv.cmvideo.cn:80/8428799834696888424/1.m3u8?channel-
 
 💚四川卫视,http://221.7.49.226:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 💚四川卫视,http://183.223.157.33:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-四川经济,http://183.223.157.33:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-四川文旅,http://183.223.157.33:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-四川新闻,http://183.223.157.33:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-四川科教,http://183.223.157.33:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-峨眉电影,http://183.223.157.33:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+四川经济, 
+四川文旅, 
+四川新闻, 
+四川科教,  
+峨眉电影, 
 
 四川影视 
 四川妇女 
@@ -1003,14 +1003,24 @@ GRTN生活频道
 新星综合,http://test5.btzx.com.cn/live/13TV.stream/playlist.m3u8
 玛纳斯综合,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 
+💚北京卫视,http://175.30.70.67:8088/proxy/beijing-tv-sn.m3u8
+BRTV文艺,http://175.30.70.67:8088/proxy/beijing-tv-wy.m3u8
+BRTV科教,http://175.30.70.67:8088/proxy/beijing-tv-kj.m3u8
+BRTV影视,http://175.30.70.67:8088/proxy/beijing-tv-ys.m3u8
+BRTV财经,http://175.30.70.67:8088/proxy/beijing-tv-cj.m3u8
+BRTV体育,http://175.30.70.67:8088/proxy/beijing-tv-ty.m3u8
+BRTV生活,http://175.30.70.67:8088/proxy/beijing-tv-sh.m3u8
+BRTV新闻,http://175.30.70.67:8088/proxy/beijing-tv-xw.m3u8
+卡酷少儿,http://175.30.70.67:8088/proxy/beijing-tv-se.m3u8
+
 💚北京卫视,http://114.241.110.52:85/tsfile/live/16/1016_1.m3u8?key=txiptv   
-BTV新闻,http://114.241.110.52:85/tsfile/live/24/1024_1.m3u8?key=txiptv 
-BTV体育,http://114.241.110.52:85/tsfile/live/25/1025_1.m3u8?key=txiptv 
-BTV文艺,http://114.241.110.52:85/tsfile/live/17/1017_1.m3u8?key=txiptv 
-BTV科教,http://114.241.110.52:85/tsfile/live/18/1018_1.m3u8?key=txiptv 
-BTV影视,http://114.241.110.52:85/tsfile/live/19/1019_1.m3u8?key=txiptv 
-BTV财经,http://114.241.110.52:85/tsfile/live/20/1020_1.m3u8?key=txiptv 
-BTV生活,http://114.241.110.52:85/tsfile/live/22/1022_1.m3u8?key=txiptv
+BRTV新闻,http://114.241.110.52:85/tsfile/live/24/1024_1.m3u8?key=txiptv 
+BRTV体育,http://114.241.110.52:85/tsfile/live/25/1025_1.m3u8?key=txiptv 
+BRTV文艺,http://114.241.110.52:85/tsfile/live/17/1017_1.m3u8?key=txiptv 
+BRTV科教,http://114.241.110.52:85/tsfile/live/18/1018_1.m3u8?key=txiptv 
+BRTV影视,http://114.241.110.52:85/tsfile/live/19/1019_1.m3u8?key=txiptv 
+BRTV财经,http://114.241.110.52:85/tsfile/live/20/1020_1.m3u8?key=txiptv 
+BRTV生活,http://114.241.110.52:85/tsfile/live/22/1022_1.m3u8?key=txiptv
 
 💚天津卫视,http://60.26.14.209:85/tsfile/live/5/1000.m3u8?key=txiptv 
 天津新闻,http://60.26.14.209:85/tsfile/live/9/1001.m3u8?key=txiptv
